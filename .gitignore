@@ -1,3 +1,6 @@
 /documents
 /__pycache__
 /.github
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml
