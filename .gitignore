@@ -5,3 +5,4 @@
 !/.github/workflows/
 !/.github/workflows/tests.yml
 /.github
+requirements-dev.txt
